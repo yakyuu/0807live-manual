@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプル配信アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="streamer-view">
+            <h2>配信者</h2>
+            <video id="localVideo" autoplay muted></video>
+            <button id="startStreamBtn">配信開始</button>
+            <div id="streamer-comments" class="comment-area">
+                <h3>コメント欄</h3>
+            </div>
+        </div>
+
+        <div class="listener-view">
+            <h2>リスナー</h2>
+            <video id="remoteVideo" autoplay></video>
+            <div id="listener-comments" class="comment-area">
+                <h3>コメント欄</h3>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="commentInput" placeholder="コメントを入力">
+                <button id="sendCommentBtn">送信</button>
+            </div>
+            <div class="gift-section">
+                <h3>手持ちコイン: <span id="myCoins">100</span></h3>
+                <button id="gift1CoinBtn">1コインギフト</button>
+                <button id="gift20CoinBtn">20コインギフト</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
